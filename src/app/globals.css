@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --fg-green: #1a3c2a;
+  --fg-amber: #a85408;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-stone-100 text-stone-900 antialiased;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Bengali", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Bengali text renders with proper metrics */
+.bn {
+  font-family: "Noto Sans Bengali", "Nirmala UI", ui-sans-serif, system-ui, sans-serif;
+  line-height: 1.7;
+}
+
+@keyframes fg-fade-up {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.fg-anim {
+  animation: fg-fade-up 0.45s ease-out both;
+}
+
+.fg-mono {
+  font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
